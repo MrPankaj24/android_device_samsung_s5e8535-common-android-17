@@ -164,12 +164,14 @@
         },
         {
             "Name": "TouchscreenEnable",
-            "Path": "/sys/class/sec/tsp/enabled",
+            "Type": "Property",
+            "Path": "vendor.tsp.interactive",
             "Values": [
-                "2,1",
-                "1,0"
+                "1",
+                "0"
             ],
-            "ResetOnInit": true
+            "DefaultIndex": 1,
+            "ResetOnInit": false
         },
         {
             "Name": "DoubleTapToWakeEnable",
@@ -349,7 +351,7 @@
             "PowerHint": "INTERACTIVE",
             "Node": "TouchscreenEnable",
             "Duration": 0,
-            "Value": "2,1"
+            "Value": "1"
         },
         {
             "PowerHint": "DOUBLE_TAP_TO_WAKE",

@@ -13,5 +13,9 @@ allow vendor_init pdp_efs_file:file getattr;
 
 allow vendor_init proc_sched:file rw_file_perms;
 
+allow vendor_init sysfs_sec_touchscreen:dir r_dir_perms;
+allow vendor_init sysfs_sec_touchscreen:lnk_file r_file_perms;
+allow vendor_init sysfs_touchscreen_writable:file rw_file_perms;
+
 dontaudit vendor_init radio_prop:file read;
 dontaudit vendor_init system_prop:file read;
