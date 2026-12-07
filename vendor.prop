@@ -87,6 +87,7 @@ debug.sf.predict_hwc_composition_strategy=0
 graphics.gpu.profiler.support=true
 persist.sys.sf.color_saturation=1.0
 ro.surface_flinger.supports_background_blur=1
+ro.surface_flinger.blur_disabled_by_default=true
 ro.opengles.version=196610
 
 ## IncrementalFS

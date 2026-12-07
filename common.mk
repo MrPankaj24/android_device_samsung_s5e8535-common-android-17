@@ -236,9 +236,13 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayCommon \
     LineageSDKOverlayCommon \
     SettingsOverlayCommon \
+    SystemUIOverlayCommon \
     TelephonyResCommon \
     WifiOverlayCommon \
     NcmTetheringOverlay
+
+# crDroid Face Unlock
+TARGET_FACE_UNLOCK_SUPPORTED := true
 
 PRODUCT_ENFORCE_RRO_TARGETS += *
 

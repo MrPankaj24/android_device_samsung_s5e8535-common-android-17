@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2026 crDroid Android Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Exynos TMU thermal zones report millidegrees Celsius -->
+    <integer name="config_cpuTempDivider" translatable="false">1000</integer>
+</resources>
