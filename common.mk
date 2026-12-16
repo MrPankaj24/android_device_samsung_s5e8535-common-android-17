@@ -236,6 +236,7 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayCommon \
     LineageSDKOverlayCommon \
     SettingsOverlayCommon \
+    SystemUIOverlayCommon \
     TelephonyResCommon \
     WifiOverlayCommon \
     NcmTetheringOverlay
