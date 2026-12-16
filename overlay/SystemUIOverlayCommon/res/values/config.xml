@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Exynos battery/current_now reports mA instead of uA; normalize by 1000/1 -->
+    <integer name="config_currentInfoDivider" translatable="false">1</integer>
+</resources>
