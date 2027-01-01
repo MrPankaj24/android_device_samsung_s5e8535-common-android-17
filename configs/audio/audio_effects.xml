@@ -91,11 +91,8 @@
         <effect name="aec" library="pre_processing" uuid="bb392ec0-8d4d-11e0-a896-0002a5d5c51b"/>
         <effect name="ns" library="pre_processing" uuid="c06c8400-8e06-11e0-9cb6-0002a5d5c51b"/>
 
-    <!-- Supporting Dolby offload effect -->
-        <effectProxy name="dap_proxy" library="proxy" uuid="9d4921da-8225-4f29-aefa-39537a04bcaa">
-            <libsw library="dap" uuid="6ab06da4-c516-4611-8166-452799218539"/>
-            <libhw library="offload" uuid="a0c30891-8246-4aef-b8ad-d53e26da0253"/>
-        </effectProxy>
+    <!-- Dolby Atmos -->
+        <effect name="dap" library="dap" uuid="9d4921da-8225-4f29-aefa-39537a04bcaa"/>
         <effect name="volumemonitor_hw" library="offload" uuid="052a63b0-f95a-11e9-8f0b-362b9e155667"/>
         <effect name="spatializer" library="spatializer" uuid="ccd4cf09-a79d-46c2-9aae-06a1698d6c8f"/>
     </effects>

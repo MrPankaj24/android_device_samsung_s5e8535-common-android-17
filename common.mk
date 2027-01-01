@@ -57,8 +57,8 @@ PRODUCT_COPY_FILES += \
 
 TARGET_EXCLUDES_AUDIOFX := true
 
-PRODUCT_PACKAGES += \
-    SamsungDAP
+# Dolby Atmos
+$(call inherit-product, hardware/dolby/dolby.mk)
 
 PRODUCT_PACKAGES += \
     libsamsungSoundbooster_plus \

@@ -183,4 +183,5 @@
             <Feature name="encoding-statistics" />
         </MediaCodec>
     </Encoders>
+    <Include href="media_codecs_dolby_audio.xml" />
 </MediaCodecs>
